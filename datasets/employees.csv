@@ -1,0 +1,16 @@
+id,name,department,salary,hire_date,rating,city
+1,Alice Johnson,Engineering,75000,2020-03-15,4.5,New York
+2,Bob Smith,Marketing,55000,2019-07-22,3.8,Los Angeles
+3,Charlie Brown,Engineering,82000,2018-11-01,4.2,New York
+4,Diana Prince,Sales,62000,2021-01-10,4.8,Chicago
+5,Eve Wilson,Marketing,58000,2020-06-05,3.5,Los Angeles
+6,Frank Miller,Engineering,90000,2017-04-20,4.7,San Francisco
+7,Grace Lee,Sales,65000,2019-09-15,4.1,Chicago
+8,Henry Davis,Engineering,78000,2020-08-30,3.9,New York
+9,Ivy Chen,Marketing,52000,2021-03-12,4.0,Los Angeles
+10,Jack Taylor,Sales,70000,2018-12-01,4.4,San Francisco
+11,Kate Brown,Engineering,85000,2019-02-28,4.6,New York
+12,Leo Garcia,Marketing,48000,2021-06-15,3.2,Chicago
+13,Mia Rodriguez,Sales,58000,2020-10-20,3.7,Los Angeles
+14,Noah White,Engineering,95000,2016-08-10,4.9,San Francisco
+15,Olivia Martin,Marketing,60000,2019-04-25,4.3,New York
